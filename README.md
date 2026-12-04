@@ -1,5 +1,5 @@
 # 💫 About Me:
-on the grind for cybersecurity. <br>Currently learning python(intermediate), java(beginner) and hope to learn C++ amongst others!<br>
+Aspiring to be a cybersecurity engineer. <br>Currently learning python(intermediate), java(beginner) and hope to learn C++ amongst others!<br>
 
 
 ## 🌐 Socials:
